@@ -1,5 +1,5 @@
 # Plancake
-A lightweight binary serialization framework for C#.
+A lightweight binary serialization framework for .NET applications.
 > Plancake does not define any serializers on its own except for the ones in the
 > [test](https://github.com/MonkeManII/Plancake/tree/main/MSTest) and [example](https://github.com/MonkeManII/Plancake/tree/main/example) directories.
 > Instead, it is intended to be used as a library to define your own serializers.
